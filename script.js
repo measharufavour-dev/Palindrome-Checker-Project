@@ -40,7 +40,7 @@ function myreverseString(str) {
 
 function check() {
   let value = input.value;
-  const reverse = myreverseString.value;
+  const reverse = myreverseString(value);
   if (value === reverse) {
     result.innerText = `"${value}" is a Palindrome 👌👌`;
     result.style.color = "green";
